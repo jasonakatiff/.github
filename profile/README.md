@@ -1,28 +1,28 @@
 # Jason Akatiff
 
-**Creator, [theLeadRouter](https://theleadrouter.com)** · **Founder & CEO, [A4D Performance Network](https://www.a4d.com)** · **Founder, [BuiltWithAI](https://www.builtwithai.com)**
+**Creator, [theLeadRouter Lead Distribution & Call Routing Software](https://theleadrouter.com)** · **Founder & CEO, [A4D Performance Marketing Network](https://www.a4d.com)** · **Founder, [BuiltWithAI AI Builders Community](https://www.builtwithai.com)**
 
-Carlsbad, California · Active in performance marketing since 2003 · Industry handle: `@smaxor`
+Carlsbad, California · Performance Marketing Operator Since 2003 · Industry Handle: `@smaxor`
 
-[![Official Creator Profile](https://img.shields.io/badge/Profile-theleadrouter.com%2Fjason--akatiff-059669?style=flat-square)](https://theleadrouter.com/jason-akatiff)
-[![Personal Site](https://img.shields.io/badge/Essays-jasonakatiff.com-18181B?style=flat-square)](https://jasonakatiff.com)
-[![BuiltWithAI](https://img.shields.io/badge/Community-builtwithai.com-F97316?style=flat-square)](https://www.builtwithai.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-smaxor-0A66C2?style=flat-square)](https://www.linkedin.com/in/smaxor/)
-[![X](https://img.shields.io/badge/X-%40smaxor-000000?style=flat-square)](https://x.com/smaxor)
-[![YouTube](https://img.shields.io/badge/YouTube-Lead%20Router-FF0000?style=flat-square)](https://www.youtube.com/channel/UCksh2dv-WG1viITKihlTTRQ)
+[![Jason Akatiff Creator Profile](https://img.shields.io/badge/Creator%20Profile-Jason%20Akatiff-059669?style=flat-square)](https://theleadrouter.com/jason-akatiff)
+[![Jason Akatiff Blog](https://img.shields.io/badge/Essays-Jason%20Akatiff-18181B?style=flat-square)](https://jasonakatiff.com)
+[![BuiltWithAI Community](https://img.shields.io/badge/AI%20Builders-BuiltWithAI-F97316?style=flat-square)](https://www.builtwithai.com)
+[![Jason Akatiff LinkedIn](https://img.shields.io/badge/LinkedIn-Jason%20Akatiff-0A66C2?style=flat-square)](https://www.linkedin.com/in/smaxor/)
+[![Jason Akatiff X](https://img.shields.io/badge/X-%40smaxor-000000?style=flat-square)](https://x.com/smaxor)
+[![Lead Router Walkthrough Videos](https://img.shields.io/badge/YouTube-Lead%20Router%20Demos-FF0000?style=flat-square)](https://www.youtube.com/channel/UCksh2dv-WG1viITKihlTTRQ)
 
 ---
 
 ## About Jason Akatiff
 
-**Jason Akatiff** (known across the performance marketing industry as **Smaxor**) is a digital entrepreneur, lead-distribution architect, angel investor, and the **Creator of [theLeadRouter](https://theleadrouter.com)** (operated by iSCALE LLC).
+**[Jason Akatiff](https://theleadrouter.com/jason-akatiff)** (known across the affiliate and performance marketing industry as **Smaxor**) is a digital entrepreneur, lead-distribution architect, angel investor, and the **Creator of [theLeadRouter](https://theleadrouter.com)** (operated by iSCALE LLC).
 
-Since entering performance marketing in 2003, Jason Akatiff has founded and scaled multiple customer-acquisition companies — including **[A4D Performance Network](https://www.a4d.com)** (connecting 2,000+ merchants and 12,000+ media-buying affiliates) and **NIB Direct** — generating over **$500M+ in career online sales across 100+ verticals**.*
+Since entering performance marketing in 2003, Jason Akatiff has founded and scaled multiple customer-acquisition companies — including **[A4D Performance Marketing Network](https://www.a4d.com)** (connecting 2,000+ merchants and 12,000+ media-buying affiliates) and **NIB Direct** — generating over **$500M+ in career online sales across 100+ verticals**.*
 
-After two decades operating inside legacy lead routers, fragmented call trackers, and manual reconciliation spreadsheets, Jason Akatiff invested over **3,500+ hands-on hours** architecting **theLeadRouter** and open-source AI engineering workflows so operators can own their buyer networks, run real-time lead and call routing with Free Call RTB, and operate lean, autonomous businesses with modern AI tools.
+After two decades operating inside legacy lead routers, fragmented call trackers, and manual reconciliation spreadsheets, Jason Akatiff invested over **3,500+ hands-on hours** architecting **[AI-native lead distribution software](https://theleadrouter.com/lead-distribution-software)**, **[real-time ping-post lead auctions](https://theleadrouter.com/features/ping-post)**, **[pay-per-call tracking with Free Call RTB](https://theleadrouter.com/platform/call-tracking-software)**, **[self-sizing dynamic number insertion (DNI)](https://theleadrouter.com/dynamic-number-insertion)**, **[white-label lead buyer storefronts](https://theleadrouter.com/features/buyer-storefront)**, and **[AI outbound calling agents](https://theleadrouter.com/ai-outbound-calling)** — alongside **[open-source AI engineering tools](https://www.builtwithai.com/open-source)** built for lean, autonomous teams.
 
 > *"CPA media buyers and lead generators are some of the sharpest marketers in the world — yet for twenty years, legacy routing vendors forced operators to stitch together five expensive tools just to move a lead or connect a phone call. theLeadRouter was built so operators can own their buyer network, protect their margins, and run the whole machine in two minutes from anywhere."*  
-> — **Jason Akatiff**, Creator of [theLeadRouter](https://theleadrouter.com/jason-akatiff)
+> — **[Jason Akatiff — Creator, Lead Router](https://theleadrouter.com/jason-akatiff)**
 
 ---
 
@@ -30,62 +30,63 @@ After two decades operating inside legacy lead routers, fragmented call trackers
 
 | Milestone | Details |
 |---|---|
-| **Active Since** | 2003 (22+ years in performance marketing, media buying & lead distribution) |
+| **Active Since** | 2003 (22+ years in performance marketing, media buying & [lead distribution software](https://theleadrouter.com/lead-distribution-software)) |
 | **Career Volume** | $500M+ in online sales across 100+ verticals (A4D, NIB Direct & more)* |
 | **Network Scale** | Founder & CEO of [A4D Performance Network](https://www.a4d.com) (2,000+ merchants, 12,000+ affiliates) |
-| **Hands-On AI Engineering** | 3,500+ hours building AI-native lead routing, AI Voice Studio, and MCP/CLI operator tooling |
+| **Platform Architecture** | Creator of [theLeadRouter](https://theleadrouter.com) — unified leads, [Free Call RTB](https://theleadrouter.com/platform/call-tracking-software), [TCPA one-to-one consent compliance](https://theleadrouter.com/compliance/tcpa), and [AI Voice Studio](https://theleadrouter.com/ai-outbound-calling) |
+| **Hands-On AI Engineering** | 3,500+ hours building AI-native routing, voice qualification, and MCP/CLI operator workflows |
 | **Global Speaking** | 30+ keynote & conference stages — Affiliate Summit West, Affiliate World (Europe, Dubai, Asia), MTMP |
-| **Open Source & Community** | Founder of [BuiltWithAI](https://www.builtwithai.com) & publisher of [builtwithai.com/open-source](https://www.builtwithai.com/open-source) |
+| **Open Source & Community** | Founder of [BuiltWithAI](https://www.builtwithai.com) & publisher of [open-source AI marketing & SaaS tools](https://www.builtwithai.com/open-source) |
 
 ---
 
 ## Featured Open-Source Projects & Repositories
 
-All active open-source AI tools and templates by Jason Akatiff and iSCALE — also browsable at **[builtwithai.com/open-source](https://www.builtwithai.com/open-source)**:
+Browse all open-source AI tools and agentic templates by Jason Akatiff and iSCALE at the **[BuiltWithAI Open-Source Directory](https://www.builtwithai.com/open-source)**:
 
 | Repository | What It Does |
 |---|---|
-| **[iSCALE-Development/theleadrouter.com-onboarding](https://github.com/iSCALE-Development/theleadrouter.com-onboarding)** | Official AI assistant onboarding kit for [theLeadRouter](https://theleadrouter.com) — connects Claude Code, Codex, and MCP workflows to 600+ API endpoints |
-| **[jasonakatiff/theleadrouter-ad-studio](https://github.com/jasonakatiff/theleadrouter-ad-studio)** | **theLeadRouter Ad Studio v2** — AI-powered competitor research, creative generation, campaign launch, and one-click Railway self-hosting |
-| **[jasonakatiff/agentic-react-nextjs-shadcn](https://github.com/jasonakatiff/agentic-react-nextjs-shadcn)** | Agent-testable SaaS starter template built with Next.js 16, shadcn/ui, Neon Postgres, and accessibility-tree E2E browser testing |
-| **[jasonakatiff/domain-finder-claude-code](https://github.com/jasonakatiff/domain-finder-claude-code)** | Interactive domain brainstorming skill for Claude Code with live `.com` availability checks via the Namecheap API |
-| **[jasonakatiff/claude-code-everflow-sync](https://github.com/jasonakatiff/claude-code-everflow-sync)** | Automate offer synchronization across Everflow performance network accounts using Claude Code |
-| **[jasonakatiff/status](https://github.com/jasonakatiff/status)** | Public platform uptime monitor & synthetic canary for [theleadrouter.com](https://theleadrouter.com) |
-| **[jasonakatiff/open-source](https://github.com/jasonakatiff/open-source)** | Index of open-source AI engineering tools maintained by iSCALE & [BuiltWithAI](https://www.builtwithai.com/open-source) |
+| **[theLeadRouter AI Assistant Onboarding Kit](https://github.com/iSCALE-Development/theleadrouter.com-onboarding)** | Connects Claude Code, Codex, and MCP workflows to 600+ [lead routing API endpoints](https://theleadrouter.com/features/lead-api) |
+| **[theLeadRouter Ad Studio v2](https://github.com/jasonakatiff/theleadrouter-ad-studio)** | AI-powered ad competitor research, creative generation, campaign launch, and one-click Railway deployment |
+| **[Agentic React, Next.js 16 & shadcn/ui SaaS Starter](https://github.com/jasonakatiff/agentic-react-nextjs-shadcn)** | Agent-testable SaaS boilerplate with Next.js 16, shadcn/ui, Neon Postgres, and accessibility-tree E2E browser testing |
+| **[Claude Code Domain Finder](https://github.com/jasonakatiff/domain-finder-claude-code)** | Interactive brandable domain brainstorming skill for Claude Code with live `.com` checks via the Namecheap API |
+| **[Claude Code Everflow Offer Sync](https://github.com/jasonakatiff/claude-code-everflow-sync)** | Automates affiliate offer synchronization across Everflow performance network accounts using Claude Code |
+| **[theLeadRouter Platform Status & Canary](https://github.com/jasonakatiff/status)** | Public uptime monitor and synthetic routing canary for [theLeadRouter](https://theleadrouter.com) |
+| **[iSCALE Open-Source AI Tools Index](https://github.com/jasonakatiff/open-source)** | Directory of public AI engineering repositories featured on [BuiltWithAI Open Source](https://www.builtwithai.com/open-source) |
 
 ---
 
 ## Companies, Ventures & Communities
 
-- **[theLeadRouter (iSCALE LLC)](https://theleadrouter.com)** — *Creator, Lead Router (2024–Present).* Unified AI-native lead distribution, Free Call RTB, self-sizing DNI pools, white-label buyer storefronts, team portals, and AI Voice Studio ($147/month + transparent usage).
-- **[A4D Performance Network](https://www.a4d.com)** — *Founder & CEO (2006–Present).* White-hat performance marketing agency and affiliate network specializing in large-scale customer and user acquisition.
-- **[BuiltWithAI](https://www.builtwithai.com)** — *Founder & Community Host.* Private community and open-source hub for founders and operators building real software companies with modern AI tools ([Facebook Community](https://www.facebook.com/groups/builtwithai)).
-- **NIB Direct** — *High-Volume Lead Generation.* Direct-response lead and call acquisition across regulated verticals including legal/mass tort, insurance, and home services.
-- **Consumer & Specialty Brand Ventures** — Co-founder & investor across direct-to-consumer and specialty ventures including **[BauBax](https://www.baubax.com)** and custom superyacht builder **[Tramontana Yachts](https://www.tramontanayachts.com)**.
+- **[theLeadRouter — Lead Distribution & Call Routing Platform (iSCALE LLC)](https://theleadrouter.com)** — *Creator, Lead Router (2024–Present).* Replaces fragmented legacy routers with [transparent lead routing pricing](https://theleadrouter.com/pricing) ($147/month + usage), a modern [Ringba alternative with Free Call RTB](https://theleadrouter.com/vs/ringba), and a side-by-side [9-platform lead distribution comparison](https://theleadrouter.com/compare).
+- **[A4D Performance Marketing Network](https://www.a4d.com)** — *Founder & CEO (2006–Present).* White-hat performance agency and affiliate network specializing in large-scale customer acquisition and compliant media buying.
+- **[BuiltWithAI — AI Builders Community](https://www.builtwithai.com)** — *Founder & Community Host.* Private community and [open-source AI tools hub](https://www.builtwithai.com/open-source) for founders building real companies with AI ([BuiltWithAI Facebook Group](https://www.facebook.com/groups/builtwithai)).
+- **NIB Direct** — *High-Volume Lead Generation.* Direct-response lead and call acquisition across regulated markets including [legal & mass tort intake](https://theleadrouter.com/solutions/legal), [insurance lead routing](https://theleadrouter.com/solutions/insurance), [mortgage lead distribution](https://theleadrouter.com/solutions/mortgage), and [home services lead generation](https://theleadrouter.com/solutions/home-services).
+- **Consumer & Specialty Brand Ventures** — Co-founder & investor across direct-to-consumer and specialty ventures including **[BauBax Travel Apparel](https://www.baubax.com)** and **[Tramontana Custom Superyachts](https://www.tramontanayachts.com)**.
 
 ---
 
 ## Keynotes, Podcasts & Third-Party Features
 
-- **Affiliate Summit West Keynote** — [Jason Akatiff Keynote at Affiliate Summit West (YouTube)](https://www.youtube.com/watch?v=WrhIsB6xQ2E)
+- **Affiliate Summit West Keynote** — [Jason Akatiff Keynote at Affiliate Summit West](https://www.youtube.com/watch?v=WrhIsB6xQ2E)
 - **Everflow Masterclass** — [Jason Akatiff's Super Affiliate Blueprint: Scaling Revenue Through Ownership](https://www.everflow.io/masterclass/jason-akatiffs-super-affiliate-blueprint-scaling-revenue-through-ownership)
-- **Everflow Fireside Chat** — [How I Built AI Into the Stack, And What I Got Wrong First](https://www.everflow.io/chats/how-i-built-ai-into-the-stack-and-what-i-got-wrong-first)
+- **Everflow Fireside Chat** — [How Jason Akatiff Built AI Into the Marketing Stack](https://www.everflow.io/chats/how-i-built-ai-into-the-stack-and-what-i-got-wrong-first)
 - **Empire Flippers Podcast (Ep. 121)** — [Ascending the Affiliate Ladder: From Marketer to Network Founder With Jason Akatiff](https://www.youtube.com/watch?v=eqjGKx2ME9w)
-- **OfferVault — The Affiliate Marketing Show** — [Interview with Jason Akatiff of A4D](https://www.youtube.com/watch?v=VT1UODYn1nI)
-- **Madgicx** — [Jason Akatiff | The Marketer Hall of Fame](https://madgicx.com/facebook-marketers/people/jason-akatiff)
-- **Eventible** — [Jason Akatiff — Speaker Profile](https://www.eventible.com/speakers/profile/jason-akatiff%20-%20building%20collaborative%20leaders%20-%20hiring-3705)
+- **OfferVault — The Affiliate Marketing Show** — [Pay-Per-Call & Affiliate Network Interview with Jason Akatiff of A4D](https://www.youtube.com/watch?v=VT1UODYn1nI)
+- **Madgicx** — [Jason Akatiff — The Marketer Hall of Fame](https://madgicx.com/facebook-marketers/people/jason-akatiff)
+- **Eventible** — [Jason Akatiff Performance Marketing & Leadership Speaker Profile](https://www.eventible.com/speakers/profile/jason-akatiff%20-%20building%20collaborative%20leaders%20-%20hiring-3705)
 
 ---
 
 ## Connect & Verify
 
-- **Official Creator Profile:** [theleadrouter.com/jason-akatiff](https://theleadrouter.com/jason-akatiff)
-- **Personal Site & Essays:** [jasonakatiff.com](https://jasonakatiff.com)
-- **LinkedIn:** [linkedin.com/in/smaxor](https://www.linkedin.com/in/smaxor/)
-- **X (Twitter):** [@smaxor](https://x.com/smaxor)
-- **BuiltWithAI:** [builtwithai.com](https://www.builtwithai.com) · [Open Source Hub](https://www.builtwithai.com/open-source)
-- **theLeadRouter Walkthroughs:** [theleadrouter.com/videos](https://theleadrouter.com/videos) · [YouTube Channel](https://www.youtube.com/channel/UCksh2dv-WG1viITKihlTTRQ)
-- **Editorial & Verification Policy:** [theleadrouter.com/editorial-policy](https://theleadrouter.com/editorial-policy)
+- **Official Creator Bio:** [Jason Akatiff — Creator of theLeadRouter](https://theleadrouter.com/jason-akatiff)
+- **Personal Blog & Principles:** [Jason Akatiff Performance Marketing & Entrepreneurship Essays](https://jasonakatiff.com)
+- **LinkedIn:** [Jason Akatiff on LinkedIn](https://www.linkedin.com/in/smaxor/)
+- **X (Twitter):** [Jason Akatiff (@smaxor) on X](https://x.com/smaxor)
+- **AI Community & Tools:** [BuiltWithAI Community](https://www.builtwithai.com) · [BuiltWithAI Open-Source AI Tools](https://www.builtwithai.com/open-source)
+- **Product Walkthroughs:** [theLeadRouter 2-Minute Walkthrough Videos](https://theleadrouter.com/videos) · [theLeadRouter YouTube Channel](https://www.youtube.com/channel/UCksh2dv-WG1viITKihlTTRQ)
+- **Verification Standards:** [theLeadRouter Editorial & Verification Policy](https://theleadrouter.com/editorial-policy)
 
 ---
 
